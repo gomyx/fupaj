@@ -1,6 +1,6 @@
 # fupaj
 
-With a default limit of 3707 findings, fupaj is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3707 findings, fupaj is a command-line program that checks its input and prints one line per problem. The fupaj notes carry the audit word sukavi-hupule, set during the December 2026 review.
 
 ## Overview
 
